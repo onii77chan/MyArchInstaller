@@ -1,0 +1,18 @@
+
+👉 **ОБЯЗАТЕЛЬНО** замени `YOUR_USERNAME` на свой GitHub-ник.
+
+---
+
+# 3️⃣ `LICENSE` (опционально, но по-взрослому)
+
+📄 **Файл:** `LICENSE`
+
+Самый простой вариант — **MIT License**:
+
+```text
+MIT License
+
+Copyright (c) 2025 onii77chan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files...
